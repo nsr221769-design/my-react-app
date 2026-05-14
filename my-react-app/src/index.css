@@ -1,0 +1,91 @@
+/* 1. نجعل الصفحة تأخذ كامل طول الشاشة دون ألوان ثابتة */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* 2. فئة الوضع الداكن: تطبق عند تحقق الشرط */
+.dark-theme {
+  background-color: #0f172a !important; /* الكحلي */
+  color: #ffffff !important;           /* الأبيض */
+  min-height: 100vh;                   /* يغطي كامل ارتفاع الشاشة */
+  transition: all 0.3s ease;           /* تجعل الانتقال ناعماً */
+}
+
+/* 3. فئة الوضع الفاتح: تطبق عند عكس الشرط */
+.light-theme {
+  background-color: #f8f9fa !important; /* رمادي فاتح */
+  color: #0f172a!important;           /* أسود */
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+.dark-theme h1, .dark-theme p {
+  color: #ffffff;
+}
+
+.light-theme h1, .light-theme p {
+  color: #0f172a;
+}
+.dark-theme .nav-link, 
+.dark-theme .sign-in-btn
+ {
+  color: #ffffff !important;
+}
+
+/* إذا كان الموقع فاتحاً، اجعلهم باللون الكحلي */
+.light-theme .nav-link, 
+.light-theme .sign-in-btn
+ {
+  color: #0f172a !important;
+}
+.dark-theme .brand-logo{
+  color:#ffffff !important;
+}
+.light-theme .brand-logo{
+  color:#0f172a !important;
+  
+}
+
+/* لمسة احترافية: تغيير اللون عند مرور الماوس (Hover) */
+.dark-theme .nav-link:hover { color: #a855f7 !important; } /* بنفسجي فاتح */
+.light-theme .nav-link:hover { color: #3b82f6 !important; } /* أزرق */
+
+.dark-theme .custom-box {
+  background-color: #1e293b !important;
+  border: 1px solid #334155 !important;
+
+}
+
+.light-theme .custom-box {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.dark-theme .progress-bar {
+  background-color:#334155 !important;
+}
+.light-theme .progress-bar {
+  background-color:#e2e8f0 !important;
+}
+/* إخفاء شريط التمرير مع بقاء خاصية السحب */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* لمتصفحات كروم وسفاري */
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* لمتصفح إيدج */
+  scrollbar-width: none;  /* لمتصفح فايرفوكس */
+}
+/* --- تنسيقات صندوق النصائح (Tips Box) --- */
+.dark-theme .tips-box {
+  /* لون أزرق شفاف جداً للخلفية */
+  background-color: rgba(59, 130, 246, 0.08) !important;
+  /* إطار أزرق بارز قليلاً */
+  border: 1px solid rgba(59, 130, 246, 0.2) !important; 
+}
+
+.light-theme .tips-box {
+  background-color: rgba(59, 130, 246, 0.05) !important;
+  border: 1px solid rgba(59, 130, 246, 0.2) !important;
+}
